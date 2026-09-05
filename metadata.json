@@ -1,0 +1,6 @@
+{
+  "name": "TypeLab — Interactive Typing Simulator",
+  "description": "An interactive typing simulator laboratory featuring real-time finger mapping, realistic keyboard mechanics, and infinite dynamic sequence training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
